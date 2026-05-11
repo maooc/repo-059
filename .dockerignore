@@ -1,0 +1,16 @@
+.git
+__pycache__
+*.pyc
+*.pyo
+*.db
+*.sqlite
+*.sqlite3
+.env
+.DS_Store
+node_modules
+*.log
+docker-run-screenshot.png
+docker-api-smoke.txt
+.pytest_cache
+.coverage
+htmlcov
